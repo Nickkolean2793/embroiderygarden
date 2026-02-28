@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Embroidery Garden</title>
+    <link rel="icon" type="image/png" href="static/img/logo.png">
+    <link rel="stylesheet" href="static/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="static/img/logo.png" alt="Embroidery Garden Logo">
+                <div class="logo-text">
+                    <span class="brand-name">Embroidery Garden</span>
+                    <span class="brand-tagline">Comori Handmade</span>
+                </div>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Acasă</a></li>
+                <li><a href="order.html" class="nav-link">Comandă</a></li>
+                <li><a href="gallery.html" class="nav-link">Galerie</a></li>
+                <li><a href="about.html" class="nav-link">Despre Noi</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                <li><a href="contact-en.html" class="nav-link lang-switch">🇬🇧 EN</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Contactează-ne</h1>
+        <p>Ne-ar face plăcere să auzim de la tine!</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h2>Ia Legătura cu Noi</h2>
+                    <p>Ai o întrebare sau vrei să plasezi o comandă? Contactează-ne prin oricare dintre canalele de mai jos:</p>
+                    
+                    <div class="contact-cards">
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Telefon</h3>
+                                <a href="tel:+4077177453">+4077177453</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Email</h3>
+                                <a href="mailto:bordeigabriela0@gmail.com">bordeigabriela0@gmail.com</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Messaging Apps -->
+                    <div class="messaging-section">
+                        <h3>Scrie-ne Direct</h3>
+                        <p>Click mai jos pentru a începe o conversație:</p>
+                        <div class="messaging-buttons">
+                            <a href="https://wa.me/4077177453" class="messaging-btn whatsapp" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                                <span>WhatsApp</span>
+                            </a>
+                            <a href="viber://chat?number=4077177453" class="messaging-btn viber">
+                                <i class="fab fa-viber"></i>
+                                <span>Viber</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Working Hours -->
+                    <div class="hours-section">
+                        <h3><i class="fas fa-clock"></i> Program de Lucru</h3>
+                        <ul class="hours-list">
+                            <li><span>Luni - Vineri:</span> 9:00 - 20:00</li>
+                            <li><span>Sâmbătă:</span> 10:00 - 18:00</li>
+                            <li><span>Duminică:</span> La programare</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <h2>Trimite un Mesaj</h2>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Numele Tău</label>
+                            <input type="text" id="name" name="name" required placeholder="Introdu numele tău">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Adresa de Email</label>
+                            <input type="email" id="email" name="email" required placeholder="Introdu adresa de email">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Număr de Telefon</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Introdu numărul de telefon">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subiect</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Selectează un subiect</option>
+                                <option value="order">Plasează o Comandă</option>
+                                <option value="custom">Cerere Comandă Personalizată</option>
+                                <option value="question">Întrebare Generală</option>
+                                <option value="other">Altele</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mesajul Tău</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Spune-ne ce cauți..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <i class="fas fa-paper-plane"></i> Trimite Mesajul
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Order Info -->
+    <section class="quick-order">
+        <div class="container">
+            <div class="quick-order-content">
+                <div class="quick-order-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                </div>
+                <div class="quick-order-text">
+                    <h2>Cum Comanzi</h2>
+                    <ol>
+                        <li>Răsfoiește colecția noastră în secțiunea <a href="order.html">Comandă</a> sau <a href="gallery.html">Galerie</a></li>
+                        <li>Click pe "Comandă Acum" pe orice produs care îți place</li>
+                        <li>Contactează-ne prin telefon, email, WhatsApp sau Viber</li>
+                        <li>Vom discuta detaliile și vom aranja livrarea</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="static/img/logo.png" alt="Logo" class="footer-logo">
+                    <p>Confecționate cu dragoste, create special pentru tine.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Link-uri Rapide</h4>
+                    <ul>
+                        <li><a href="index.html">Acasă</a></li>
+                        <li><a href="order.html">Comandă</a></li>
+                        <li><a href="gallery.html">Galerie</a></li>
+                        <li><a href="about.html">Despre Noi</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contactează-ne</h4>
+                    <p><i class="fas fa-phone"></i> +4077177453</p>
+                    <p><i class="fas fa-envelope"></i> bordeigabriela0@gmail.com</p>
+                    <div class="social-links">
+                        <a href="https://wa.me/4077177453" class="social-btn whatsapp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="viber://chat?number=4077177453" class="social-btn viber"><i class="fab fa-viber"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Embroidery Garden. Toate drepturile rezervate.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="static/js/main.js"></script>
+</body>
+</html>
